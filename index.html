@@ -360,19 +360,9 @@
   .sector-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px;}
   @media (max-width:900px){ .sector-grid{grid-template-columns:repeat(2,1fr);} }
   @media (max-width:560px){ .sector-grid{grid-template-columns:1fr; gap:10px;} }
-  .sector{border-radius:12px; padding:26px 24px 28px; color:#FFF8EA; background:var(--blue);}
-  .sector:nth-child(9n+2){background:var(--red);}
-  .sector:nth-child(9n+3){background:var(--gold-ink);}
-  .sector:nth-child(9n+4){background:var(--blue-deep);}
-  .sector:nth-child(9n+5){background:#8C6418;}
-  .sector:nth-child(9n+6){background:var(--red-deep);}
-  .sector:nth-child(9n+7){background:#3D6AA3;}
-  .sector:nth-child(9n+8){background:#556a2a;}
-  .sector:nth-child(9n+9){background:#A8402F;}
-  .s-icon{width:46px; height:46px; border-radius:50%; background:rgba(255,248,234,0.16); display:flex; align-items:center; justify-content:center;}
-  .s-icon .icon{width:24px; height:24px;}
-  .sector h3{font-size:22px; color:#FFF8EA; margin-top:22px;}
-  .block .sector p{font-size:14.5px; line-height:1.55; color:rgba(255,248,234,0.86); margin-top:8px;}
+  .sector{border-radius:12px; padding:26px 24px 28px; color:var(--ink); background:var(--card); border:1px solid rgba(43,33,23,0.08);}
+  .sector h3{font-size:21px; color:var(--blue-deep); margin-top:22px;}
+  .block .sector p{font-size:14.5px; line-height:1.55; color:var(--ink-2); margin-top:8px;}
   @media (max-width:560px){ .sector{padding:20px 20px 22px; display:grid; grid-template-columns:46px 1fr; column-gap:16px;} .sector h3{margin-top:4px; font-size:20px;} .s-icon{grid-row:span 2;} }
   .cta-band{margin-top:14px; border-radius:12px; padding:30px 32px; background:var(--paper-dim); display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;}
   .cta-band h3{font-size:26px;}
@@ -516,6 +506,95 @@
   .foot p{margin:0; line-height:1.6}
   .foot-inner{border-top:1px solid rgba(255,255,255,.1); color:#8EA2BC}
   @media (max-width:860px){ .foot-cols[data-lang-block].active{grid-template-columns:1fr 1fr} }
+
+  .growth .two-col .role-grid{grid-template-columns:repeat(2,1fr);}
+  @media (max-width:760px){.growth .two-col .role-grid{grid-template-columns:1fr;}}
+  .trust-h{font-size:22px; margin:56px 0 18px;}
+  .trust-row{display:grid; grid-template-columns:repeat(4,1fr); gap:14px;}
+  @media (max-width:900px){.trust-row{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:520px){.trust-row{grid-template-columns:1fr;}}
+  .trust{background:var(--card); border:1px solid rgba(43,33,23,0.08); border-radius:12px; padding:18px 18px 20px;}
+  .trust b{display:block; font-weight:600; color:var(--blue-deep); margin-bottom:4px;}
+  .trust span{font-size:14.5px; line-height:1.55; color:var(--ink-2);}
+  .skip{position:absolute; left:12px; top:-60px; z-index:100; background:var(--blue-deep); color:#FFF8EA; padding:10px 14px; border-radius:8px; text-decoration:none; font-weight:600;}
+  .skip:focus{top:12px;}
+  @media print{ .js *{opacity:1 !important; transform:none !important;} }
+
+  .btn-hero{display:inline-flex; align-items:center; gap:10px; min-height:48px; padding:0 22px; border-radius:999px; background:var(--red); color:#fff; font-weight:600; text-decoration:none; transition:background-color 200ms ease, transform 160ms var(--ease-out);}
+  .btn-hero:hover{background:#D44A3A;} .btn-hero:hover span{transform:translateX(3px);} .btn-hero span{transition:transform 200ms var(--ease-out);}
+  .btn-hero:active{transform:scale(0.97);}
+  .hero .btn-whatsapp{min-height:48px;}
+  .route-band{display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:22px; margin:64px 0 40px;}
+  .rb-end{display:flex; flex-direction:column; gap:2px; color:#F5EBDA;}
+  .rb-end b{font-family:'Fraunces',Georgia,serif; font-weight:500; font-size:19px; white-space:nowrap;}
+  .rb-end > span{font:500 12px/1 'IBM Plex Mono',monospace; letter-spacing:.14em; color:#9FB3CF;}
+  .rb-pl{text-align:right; align-items:flex-end;}
+  .route-band [data-lang-block].active{display:inline;}
+  .rb-svg{width:100%; height:auto; overflow:visible;}
+  .rb-line{fill:none; stroke:url(#rbg); stroke-width:1.6; stroke-dasharray:2 9; stroke-linecap:round; opacity:.75; animation:rbflow 3.2s linear infinite;}
+  .rb-line-2{animation-direction:reverse; opacity:.5;}
+  .rb-node{fill:var(--blue-deep); stroke:#F5EBDA; stroke-width:2;}
+  @keyframes rbflow{to{stroke-dashoffset:-55;}}
+  @media (max-width:640px){ .route-band{grid-template-columns:1fr 1fr; gap:6px 12px; margin:44px 0 28px;} .rb-svg{grid-column:1 / -1; grid-row:2;} .rb-end b{font-size:16px;} }
+  @media (prefers-reduced-motion: reduce){ .rb-line{animation:none;} .rb-traveler{display:none;} }
+  .s-icon{width:46px; height:46px; border-radius:50%; display:flex; align-items:center; justify-content:center; transition:transform 250ms var(--ease-out), background-color 200ms ease, color 200ms ease;}
+  .s-icon .icon{width:22px; height:22px;}
+  .sector .s-icon{background:rgba(31,78,140,0.09) !important; color:var(--blue);}
+  @media (hover:hover){ .sector{transition:transform 300ms var(--ease-expo), box-shadow 300ms ease, border-color 300ms ease;} .in .sector:hover{transform:translateY(-3px); border-color:rgba(31,78,140,0.25); box-shadow:0 18px 40px -26px rgba(22,58,105,0.45);} .sector:hover .s-icon{background:var(--blue) !important; color:#fff;} }
+
+  /* aurora glow */
+  .aurora{position:absolute; inset:-20% -10% auto -10%; height:140%; pointer-events:none; filter:blur(70px); opacity:.55;}
+  .aurora i{position:absolute; border-radius:50%; mix-blend-mode:screen;}
+  .aurora i:nth-child(1){width:46vw; height:46vw; left:-6vw; top:-10vw; background:radial-gradient(circle,#2F6BC0 0,transparent 65%); animation:drift1 22s ease-in-out infinite alternate;}
+  .aurora i:nth-child(2){width:38vw; height:38vw; right:-4vw; top:4vw; background:radial-gradient(circle,#C23B2C 0,transparent 62%); opacity:.55; animation:drift2 26s ease-in-out infinite alternate;}
+  .aurora i:nth-child(3){width:30vw; height:30vw; left:34vw; top:22vw; background:radial-gradient(circle,#D9A441 0,transparent 62%); opacity:.35; animation:drift3 30s ease-in-out infinite alternate;}
+  @keyframes drift1{to{transform:translate(12vw,8vw) scale(1.15);}}
+  @keyframes drift2{to{transform:translate(-14vw,10vw) scale(.9);}}
+  @keyframes drift3{to{transform:translate(-10vw,-12vw) scale(1.2);}}
+  .hero .wrap{z-index:1;}
+  /* stats band */
+  .stats{background:var(--blue-deep); color:#F5EBDA; padding:8px 28px 72px;}
+  .kpi-row[data-lang-block].active{display:grid;}
+  .kpi-row{grid-template-columns:repeat(4,1fr); gap:0; border-top:1px solid rgba(245,235,218,.16);}
+  .kpi{padding:30px 24px 0 0;}
+  .kpi + .kpi{padding-left:24px; border-left:1px solid rgba(245,235,218,.16);}
+  .kpi b{display:block; font-family:'Fraunces',Georgia,serif; font-weight:500; font-size:clamp(44px,5.4vw,68px); line-height:1; letter-spacing:-.02em; background:linear-gradient(100deg,#FFF 20%,#F0C987 60%,#F08A7C); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .kpi > span{display:block; margin-top:10px; font-size:14.5px; color:#B9C6DA; max-width:16em;}
+  @media (max-width:760px){ .kpi-row{grid-template-columns:1fr 1fr;} .kpi:nth-child(3){padding-left:0; border-left:0;} .kpi{padding-top:24px;} }
+  /* timeline */
+  .tl-h{font-size:24px; margin:64px 0 26px;}
+  .timeline-wrap[data-lang-block].active{display:block;}
+  .timeline{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:24px; position:relative; counter-reset:t;}
+  .timeline::before{content:""; position:absolute; left:0; right:0; top:15px; height:2px; background:linear-gradient(90deg,var(--blue),var(--gold),var(--red)); transform-origin:left; transform:scaleX(var(--tl,1)); transition:transform 1400ms var(--ease-expo);}
+  .js .timeline{--tl:0;} .js .in .timeline{--tl:1;}
+  .timeline li{position:relative; padding-top:46px; counter-increment:t;}
+  .timeline li::before{content:counter(t); position:absolute; top:0; left:0; width:32px; height:32px; border-radius:50%; background:var(--blue-deep); color:#FFF8EA; display:grid; place-items:center; font:600 14px/1 'IBM Plex Mono',monospace; box-shadow:0 0 0 6px var(--paper);}
+  .timeline b{display:block; font-family:'Fraunces',Georgia,serif; font-weight:500; font-size:19px; color:var(--blue-deep);}
+  .timeline span{display:block; margin-top:6px; font-size:14.5px; line-height:1.55; color:var(--ink-2);}
+  .js .timeline li{opacity:0; transform:translateY(18px); transition:opacity 700ms var(--ease-expo), transform 900ms var(--ease-expo); transition-delay:calc(var(--n) * 180ms + 250ms);}
+  .js .in .timeline li{opacity:1; transform:none;}
+  @media (max-width:860px){ .timeline{grid-template-columns:1fr; gap:22px;} .timeline::before{left:15px; right:auto; width:2px; top:0; bottom:0; height:auto; transform-origin:top; transform:scaleY(var(--tl,1)); background:linear-gradient(180deg,var(--blue),var(--gold),var(--red));} .timeline li{padding:0 0 0 52px;} }
+  /* spotlight on cards */
+  .sector,.trust,.svc-card{position:relative; isolation:isolate;}
+  .sector::after,.trust::after,.svc-card::after{content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; z-index:-1; opacity:0; transition:opacity 300ms ease; background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(217,164,65,.20),transparent 45%);}
+  .sector:hover::after,.trust:hover::after,.svc-card:hover::after{opacity:1;}
+  /* scroll progress */
+  .progress{position:fixed; top:0; left:0; right:0; height:3px; z-index:200; transform-origin:left; transform:scaleX(0); background:linear-gradient(90deg,var(--blue-soft),var(--gold),var(--red)); pointer-events:none;}
+  @media (prefers-reduced-motion: reduce){ .aurora i{animation:none;} .js .timeline{--tl:1;} .js .timeline li{opacity:1; transform:none;} }
+
+  .svc3{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  @media (max-width:900px){.svc3{grid-template-columns:1fr;}}
+  .svc3 .svc-card{display:block; padding:30px 28px 32px; border:1px solid rgba(43,33,23,0.08);}
+  .svc3 .svc-card h3{font-size:23px; margin-bottom:16px;}
+  .svc3 .svc-card::before{content:''; display:block; width:40px; height:5px; border-radius:3px; background:var(--red); margin-bottom:18px;}
+  .svc3 .svc-card:nth-child(2)::before{background:var(--blue);} .svc3 .svc-card:nth-child(3)::before{background:var(--gold);}
+  .svc3 ul{margin:0; padding:0; list-style:none; gap:0;}
+  .svc3 li{padding:9px 0; border-top:1px solid rgba(43,33,23,0.08); font-size:15px; color:var(--ink-2);}
+  .svc3 li{padding-left:0 !important;} .svc3 li::before{display:none !important;}
+  .chips{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:34px;}
+  .chips-h{font:500 12px/1 'IBM Plex Mono',monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-3); margin-right:8px;}
+  .chip{padding:7px 14px; border-radius:999px; background:var(--card); border:1px solid rgba(43,33,23,0.10); font-size:14px; color:var(--ink-2);}
+  .hero{padding-bottom:24px;}
 </style>
 <script type="application/ld+json">
 {
@@ -583,6 +662,8 @@
     </div>
   </div>
 </div>
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#companies">Siirry sisältöön / Przejdź do treści / Skip to content</a>
 <header class="site" id="siteNav">
   <div class="site-inner">
     <a class="brand" href="#top">
@@ -592,29 +673,33 @@
     <input type="checkbox" id="menu" aria-label="Menu">
     <label class="burger" for="menu"><span></span></label>
     <nav class="main" aria-label="Main">
-      <ul class="top" data-lang-block data-lang="fi"><li class="has-sub"><a href="#services">Palvelut</a><ul class="sub"><li><a href="#services">Mistä voin auttaa</a></li><li><a href="#growth">Myynti ja kehitys</a></li><li><a href="#sectors">Toimialat</a></li></ul></li><li><a href="#companies">Yrityksille</a></li><li><a href="#life">Muuttajalle</a></li><li><a href="#about">Minusta</a></li><li><a class="nav-cta" href="#contact">Ota yhteyttä</a></li></ul>
-      <ul class="top" data-lang-block data-lang="pl"><li class="has-sub"><a href="#services">Usługi</a><ul class="sub"><li><a href="#services">W czym mogę pomóc</a></li><li><a href="#growth">Sprzedaż i rozwój</a></li><li><a href="#sectors">Branże</a></li></ul></li><li><a href="#companies">Dla firm</a></li><li><a href="#life">Dla osób prywatnych</a></li><li><a href="#about">O mnie</a></li><li><a class="nav-cta" href="#contact">Kontakt</a></li></ul>
-      <ul class="top" data-lang-block data-lang="en"><li class="has-sub"><a href="#services">Services</a><ul class="sub"><li><a href="#services">What I can help with</a></li><li><a href="#growth">Sales and growth</a></li><li><a href="#sectors">Sectors</a></li></ul></li><li><a href="#companies">For companies</a></li><li><a href="#life">For individuals</a></li><li><a href="#about">About</a></li><li><a class="nav-cta" href="#contact">Get in touch</a></li></ul>
+      <ul class="top" data-lang-block data-lang="fi"><li><a href="#companies">Yrityksille</a></li><li><a href="#services">Palvelut</a></li><li><a href="#life">Muuttajalle</a></li><li><a href="#about">Minusta</a></li><li><a class="nav-cta" href="#contact">Ota yhteyttä</a></li></ul>
+      <ul class="top" data-lang-block data-lang="pl"><li><a href="#companies">Dla firm</a></li><li><a href="#services">Usługi</a></li><li><a href="#life">Dla osób prywatnych</a></li><li><a href="#about">O mnie</a></li><li><a class="nav-cta" href="#contact">Kontakt</a></li></ul>
+      <ul class="top" data-lang-block data-lang="en"><li><a href="#companies">For companies</a></li><li><a href="#services">Services</a></li><li><a href="#life">For individuals</a></li><li><a href="#about">About</a></li><li><a class="nav-cta" href="#contact">Get in touch</a></li></ul>
     </nav>
   </div>
 </header>
 
 <!-- ============ HERO ============ -->
 <div class="hero" id="top">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap hero-grid">
 
     <div>
       <div data-lang-block data-lang="fi">
         <h1><span class="line"><span class="line-in" style="--i:0">Kaksi kieltä.</span></span><span class="line"><span class="line-in" style="--i:1">Yksi <span class="r">keskustelu.</span></span></span></h1>
-        <p class="sub">Autan yrityksiä ja ihmisiä, jotka liikkuvat Suomen ja Puolan välillä, kumpaan suuntaan tahansa. Puhun sekä suomea että puolaa äidinkielenäni. Olen asunut molemmissa maissa yli 35 vuotta.</p>
+        <p class="sub">Autan yrityksiä ja ihmisiä, jotka liikkuvat Suomen ja Puolan välillä, kumpaan suuntaan tahansa. Puhun sekä suomea että puolaa äidinkielenäni. Olen asunut Suomessa yli 35 vuotta ja tunnen myös Puolan arjen sisältä.</p>
+        <div class="cta-row"><a class="btn-hero" href="#contact">Pyydä hinta-arvio <span aria-hidden="true">→</span></a><a class="btn-whatsapp" href="https://wa.me/358408502686?text=Hei%20Eeva%2C%20haluaisin%20hinta-arvion." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>WhatsApp</a></div>
       </div>
       <div data-lang-block data-lang="pl">
         <h1><span class="line"><span class="line-in" style="--i:0">Dwa języki.</span></span><span class="line"><span class="line-in" style="--i:1">Jedna <span class="r">rozmowa.</span></span></span></h1>
-        <p class="sub">Pomagam firmom i ludziom, którzy przenoszą się między Finlandią a Polską, w obie strony. Mówię po fińsku i po polsku jak w językach ojczystych. Mieszkałam w obu krajach ponad 35 lat.</p>
+        <p class="sub">Pomagam firmom i ludziom, którzy przenoszą się między Finlandią a Polską, w obie strony. Mówię po fińsku i po polsku jak w językach ojczystych. Mieszkam w Finlandii ponad 35 lat i znam też polską codzienność od środka.</p>
+        <div class="cta-row"><a class="btn-hero" href="#contact">Poproś o wycenę <span aria-hidden="true">→</span></a><a class="btn-whatsapp" href="https://wa.me/358408502686?text=Cze%C5%9B%C4%87%20Eeva%2C%20chcia%C5%82bym%20poprosi%C4%87%20o%20wycen%C4%99." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>WhatsApp</a></div>
       </div>
       <div data-lang-block data-lang="en">
         <h1><span class="line"><span class="line-in" style="--i:0">Two languages.</span></span><span class="line"><span class="line-in" style="--i:1">One <span class="r">conversation.</span></span></span></h1>
-        <p class="sub">I help companies and people moving between Finland and Poland, in either direction. Finnish and Polish are both my native languages. I've lived in both countries for over 35 years.</p>
+        <p class="sub">I help companies and people moving between Finland and Poland, in either direction. Finnish and Polish are both my native languages. I've lived in Finland for over 35 years and know everyday life in Poland from the inside.</p>
+        <div class="cta-row"><a class="btn-hero" href="#contact">Ask for an estimate <span aria-hidden="true">→</span></a><a class="btn-whatsapp" href="https://wa.me/358408502686?text=Hi%20Eeva%2C%20I%20would%20like%20an%20estimate." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>WhatsApp</a></div>
       </div>
     </div>
 
@@ -625,19 +710,19 @@
       </div>
       <dl class="pass-body" data-lang-block data-lang="fi">
         <div class="pass-row"><dt>Kielet</dt><dd>Suomi ja puola — molemmat äidinkieliä</dd></div>
-        <div class="pass-row"><dt>Kokemus</dt><dd>Yli 35 vuotta Suomessa ja Puolassa</dd></div>
+        <div class="pass-row"><dt>Kokemus</dt><dd>Yli 35 vuotta Suomessa, juuret Puolassa</dd></div>
         <div class="pass-row"><dt>Toimialat</dt><dd>Teollisuus, telakka, kuljetus ja logistiikka</dd></div>
         <div class="pass-row"><dt>Tapa</dt><dd>Paikan päällä tai etänä (Teams, Zoom)</dd></div>
       </dl>
       <dl class="pass-body" data-lang-block data-lang="pl">
         <div class="pass-row"><dt>Języki</dt><dd>Fiński i polski — oba jak ojczyste</dd></div>
-        <div class="pass-row"><dt>Doświadczenie</dt><dd>Ponad 35 lat w Finlandii i w Polsce</dd></div>
+        <div class="pass-row"><dt>Doświadczenie</dt><dd>Ponad 35 lat w Finlandii, korzenie w Polsce</dd></div>
         <div class="pass-row"><dt>Branże</dt><dd>Przemysł, stocznie, transport i logistyka</dd></div>
         <div class="pass-row"><dt>Forma</dt><dd>Na miejscu lub zdalnie (Teams, Zoom)</dd></div>
       </dl>
       <dl class="pass-body" data-lang-block data-lang="en">
         <div class="pass-row"><dt>Languages</dt><dd>Finnish and Polish — both native</dd></div>
-        <div class="pass-row"><dt>Experience</dt><dd>35+ years in Finland and Poland</dd></div>
+        <div class="pass-row"><dt>Experience</dt><dd>35+ years in Finland, roots in Poland</dd></div>
         <div class="pass-row"><dt>Sectors</dt><dd>Industry, shipyards, transport and logistics</dd></div>
         <div class="pass-row"><dt>Format</dt><dd>On site or remote (Teams, Zoom)</dd></div>
       </dl>
@@ -648,23 +733,137 @@
 
   </div>
   <div class="wrap">
-    <div class="paths" data-lang-block data-lang="fi">
-      <a class="p1" href="#companies"><small>Yrityksille</small><strong>Työntekijä muuttaa Suomen ja Puolan välillä</strong><span class="d">Asettautuminen, tulkkaus ja viranomaisasiat yhden ihmisen hoitamina.</span><span class="go">Yrityspalvelut →</span></a>
-      <a class="p2" href="#life"><small>Muuttajalle</small><strong>Uusi arki Suomessa tai Puolassa</strong><span class="d">Viranomaiset, asunto ja arjen asiat ilman kielimuuria.</span><span class="go">Näin autan →</span></a>
-    </div>
-    <div class="paths" data-lang-block data-lang="pl">
-      <a class="p1" href="#companies"><small>Dla firm</small><strong>Pracownik przeprowadza się między Finlandią a Polską</strong><span class="d">Osiedlenie się, tłumaczenia i sprawy urzędowe z pomocą jednej osoby.</span><span class="go">Usługi dla firm →</span></a>
-      <a class="p2" href="#life"><small>Dla osób prywatnych</small><strong>Nowe życie w Finlandii lub w Polsce</strong><span class="d">Urzędy, mieszkanie i codzienne sprawy bez bariery językowej.</span><span class="go">Jak pomagam →</span></a>
-    </div>
-    <div class="paths" data-lang-block data-lang="en">
-      <a class="p1" href="#companies"><small>For companies</small><strong>An employee moving between Finland and Poland</strong><span class="d">Relocation, interpreting and paperwork, handled by one person.</span><span class="go">Company services →</span></a>
-      <a class="p2" href="#life"><small>For individuals</small><strong>A new everyday life in Finland or Poland</strong><span class="d">Authorities, housing and daily matters without a language barrier.</span><span class="go">How I help →</span></a>
+    <div class="route-band" aria-hidden="true">
+      <div class="rb-end rb-fi"><b>Turku · Espoo</b><span>FI</span></div>
+      <svg class="rb-svg" viewBox="0 0 1000 120">
+        <defs>
+          <linearGradient id="rbg" x1="0" x2="1"><stop offset="0" stop-color="#F5EBDA"/><stop offset=".5" stop-color="#D9A441"/><stop offset="1" stop-color="#F08A7C"/></linearGradient>
+        </defs>
+        <path id="rb-up" d="M20,60 C300,-10 700,-10 980,60" class="rb-line"/>
+        <path id="rb-dn" d="M980,60 C700,130 300,130 20,60" class="rb-line rb-line-2"/>
+        <g class="rb-traveler"><circle r="5" fill="#D9A441"/><circle r="11" fill="#D9A441" opacity=".22"/>
+          <animateMotion dur="5.5s" repeatCount="indefinite" rotate="0" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .25 1"><mpath href="#rb-up"/></animateMotion></g>
+        <g class="rb-traveler" opacity="0"><set attributeName="opacity" to="1" begin="2.75s"/><circle r="5" fill="#F08A7C"/><circle r="11" fill="#F08A7C" opacity=".22"/>
+          <animateMotion dur="5.5s" begin="2.75s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .25 1"><mpath href="#rb-dn"/></animateMotion></g>
+        <circle cx="20" cy="60" r="6" class="rb-node"/><circle cx="980" cy="60" r="6" class="rb-node"/>
+      </svg>
+      <div class="rb-end rb-pl"><b>Gdańsk · <span data-lang-block data-lang="fi">Varsova</span><span data-lang-block data-lang="pl">Warszawa</span><span data-lang-block data-lang="en">Warsaw</span></b><span>PL</span></div>
     </div>
   </div>
+
   <div class="ribbon"><span class="b"></span><span class="r"></span></div>
 </div>
 
 <!-- ============ ABOUT ============ -->
+<!-- ============ FOR WHOM (roles) ============ -->
+<!-- ============ SERVICES ============ -->
+<section class="block roles" id="companies">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div data-lang-block data-lang="fi"><h2>Yrityksille, joiden ihmiset muuttavat</h2></div>
+      <div data-lang-block data-lang="pl"><h2>Dla firm, których ludzie się przeprowadzają</h2></div>
+      <div data-lang-block data-lang="en"><h2>For companies whose people move</h2></div>
+    </div>
+
+    <div class="role-grid" data-lang-block data-lang="fi">
+      <div class="role-card"><h3>Puolasta Suomeen</h3><p>Uusi työntekijä tulee Espooseen tai Turkuun. Hoidan hänen kanssaan DVV-rekisteröinnin, Kelan, verokortin ja asunnon haun, ja tulkkaan siellä, missä tarvitaan.</p></div>
+      <div class="role-card"><h3>Suomesta Puolaan</h3><p>Suomalainen muuttaa Varsovaan tai Gdańskiin. Autan asunnon kanssa, PESEL-numeron ja osoitteen rekisteröinnissä sekä pankkitilin avaamisessa.</p></div>
+      <div class="role-card"><h3>Ilman sitoumusta</h3><p>Työskentelen toimeksiannoittain ja laskutan työ kerrallaan. Ensimmäisen muuton voi ottaa kokeiluna.</p></div>
+    </div>
+    <div class="role-grid" data-lang-block data-lang="pl">
+      <div class="role-card"><h3>Z Polski do Finlandii</h3><p>Nowy pracownik przyjeżdża do Espoo albo Turku. Załatwiam z nim rejestrację w DVV, Kelę, kartę podatkową i szukanie mieszkania, a tam, gdzie trzeba, tłumaczę.</p></div>
+      <div class="role-card"><h3>Z Finlandii do Polski</h3><p>Fin przeprowadza się do Warszawy albo Gdańska. Pomagam z mieszkaniem, numerem PESEL, zameldowaniem i kontem w banku.</p></div>
+      <div class="role-card"><h3>Bez zobowiązań</h3><p>Pracuję na zlecenie i wystawiam fakturę za każde zadanie. Pierwszą przeprowadzkę można potraktować jako próbę.</p></div>
+    </div>
+    <div class="role-grid" data-lang-block data-lang="en">
+      <div class="role-card"><h3>Poland to Finland</h3><p>A new hire arrives in Espoo or Turku. I handle DVV registration, Kela, the tax card and the flat search with them, and interpret wherever it's needed.</p></div>
+      <div class="role-card"><h3>Finland to Poland</h3><p>A Finn moves to Warsaw or Gdańsk. I help with the flat, the PESEL number, address registration and the bank account.</p></div>
+      <div class="role-card"><h3>No commitment</h3><p>I work per assignment and invoice per job. The first relocation can be a trial.</p></div>
+    </div>
+
+    <div class="timeline-wrap" data-lang-block data-lang="fi"><h3 class="tl-h">Esimerkki: työntekijä muuttaa Puolasta Suomeen</h3><ol class="timeline"><li><b>Ennen lähtöä</b><span>Muistilista asiakirjoista, asunnon haku etänä ja selkeä kuva siitä, mitä ensimmäisinä päivinä tapahtuu.</span></li><li><b>Ensimmäiset päivät</b><span>Rekisteröinnit viranomaisiin ja henkilötunnus. Olen mukana tiskillä ja tulkkaan.</span></li><li><b>Ensimmäinen viikko</b><span>Verokortti, pankkitili ja puhelinliittymä. Palkanmaksu voi alkaa ilman sotkuja.</span></li><li><b>Ensimmäinen kuukausi</b><span>Kela, työterveys ja arjen kysymykset. Tulkkaan työpaikan palavereissa, jos tarvitaan.</span></li></ol></div>
+    <div class="timeline-wrap" data-lang-block data-lang="pl"><h3 class="tl-h">Przykład: pracownik przeprowadza się z Polski do Finlandii</h3><ol class="timeline"><li><b>Przed wyjazdem</b><span>Lista dokumentów, szukanie mieszkania na odległość i jasny obraz pierwszych dni.</span></li><li><b>Pierwsze dni</b><span>Rejestracja w urzędach i fiński numer identyfikacyjny. Jestem przy okienku i tłumaczę.</span></li><li><b>Pierwszy tydzień</b><span>Karta podatkowa, konto w banku i telefon. Wypłata może ruszyć bez problemów.</span></li><li><b>Pierwszy miesiąc</b><span>Kela, medycyna pracy i codzienne sprawy. W razie potrzeby tłumaczę na spotkaniach w pracy.</span></li></ol></div>
+    <div class="timeline-wrap" data-lang-block data-lang="en"><h3 class="tl-h">Example: an employee moves from Poland to Finland</h3><ol class="timeline"><li><b>Before departure</b><span>A document checklist, a remote flat search and a clear picture of the first days.</span></li><li><b>First days</b><span>Registration with the authorities and a Finnish personal ID. I am at the counter and interpret.</span></li><li><b>First week</b><span>Tax card, bank account and phone plan, so payroll can start without a mess.</span></li><li><b>First month</b><span>Kela, occupational health and everyday questions. I interpret in workplace meetings if needed.</span></li></ol></div>
+  </div>
+</section>
+
+<!-- ============ SALES, STRATEGY & DEVELOPMENT ============ -->
+<!-- ============ SECTORS ============ -->
+<!-- ============ EVERYDAY LIFE ============ -->
+<section class="block services" id="services">
+  <div class="wrap">
+    <div data-lang-block data-lang="fi">
+      <div class="section-head"><h2>Palvelut</h2></div>
+      <div class="svc3"><div class="svc-card"><h3>Tulkkaus</h3><ul><li>Neuvottelut ja liiketapaamiset</li><li>Tekniset palaverit ja työmaakäynnit</li><li>Paikan päällä tai etänä (Teams, Zoom)</li></ul></div><div class="svc-card"><h3>Muutto ja asettautuminen</h3><ul><li>Suomessa: DVV, Kela, verokortti, pankkitili</li><li>Puolassa: PESEL, meldunek, pankkitili</li><li>Asunnon haku ja tuki ensimmäiset kuukaudet</li></ul></div><div class="svc-card"><h3>Yhteyshenkilö yrityksille</h3><ul><li>Puolalaisen yrityksen edustaja Suomessa</li><li>Asiakkaat, kumppanit ja tapaamiset</li><li>Tarjousten ja esitteiden käännökset</li></ul></div></div>
+      <div class="chips"><span class="chips-h">Toimialat</span><span class="chip">Teollisuus ja telakat</span><span class="chip">Rakentaminen</span><span class="chip">Kuljetus ja logistiikka</span><span class="chip">Hissit ja kiinteistötekniikka</span><span class="chip">Energia</span><span class="chip">Terveys ja hoiva</span><span class="chip">IT</span><span class="chip">Kausityö</span><span class="chip">Kauppa</span></div>
+    </div>
+    <div data-lang-block data-lang="pl">
+      <div class="section-head"><h2>Usługi</h2></div>
+      <div class="svc3"><div class="svc-card"><h3>Tłumaczenia</h3><ul><li>Negocjacje i spotkania biznesowe</li><li>Spotkania techniczne i wizyty na budowie</li><li>Na miejscu lub zdalnie (Teams, Zoom)</li></ul></div><div class="svc-card"><h3>Przeprowadzka i osiedlenie</h3><ul><li>W Finlandii: DVV, Kela, karta podatkowa, konto</li><li>W Polsce: PESEL, zameldowanie, konto</li><li>Szukanie mieszkania i wsparcie przez pierwsze miesiące</li></ul></div><div class="svc-card"><h3>Łącznik dla firm</h3><ul><li>Przedstawiciel polskiej firmy w Finlandii</li><li>Klienci, partnerzy i spotkania</li><li>Tłumaczenie ofert i broszur</li></ul></div></div>
+      <div class="chips"><span class="chips-h">Branże</span><span class="chip">Przemysł i stocznie</span><span class="chip">Budownictwo</span><span class="chip">Transport i logistyka</span><span class="chip">Windy i technika budynkowa</span><span class="chip">Energetyka</span><span class="chip">Zdrowie i opieka</span><span class="chip">IT</span><span class="chip">Praca sezonowa</span><span class="chip">Handel</span></div>
+    </div>
+    <div data-lang-block data-lang="en">
+      <div class="section-head"><h2>Services</h2></div>
+      <div class="svc3"><div class="svc-card"><h3>Interpreting</h3><ul><li>Negotiations and business meetings</li><li>Technical meetings and site visits</li><li>On site or remote (Teams, Zoom)</li></ul></div><div class="svc-card"><h3>Relocation and settling in</h3><ul><li>In Finland: DVV, Kela, tax card, bank account</li><li>In Poland: PESEL, address registration, bank account</li><li>Flat search and support through the first months</li></ul></div><div class="svc-card"><h3>A contact for companies</h3><ul><li>A Polish company's representative in Finland</li><li>Customers, partners and meetings</li><li>Translation of offers and brochures</li></ul></div></div>
+      <div class="chips"><span class="chips-h">Sectors</span><span class="chip">Industry and shipyards</span><span class="chip">Construction</span><span class="chip">Transport and logistics</span><span class="chip">Lifts and building services</span><span class="chip">Energy</span><span class="chip">Health and care</span><span class="chip">IT</span><span class="chip">Seasonal work</span><span class="chip">Retail</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block life" id="life">
+  <div class="wrap">
+
+    <div data-lang-block data-lang="fi">
+      <div class="section-head">
+        <h2>Helpompaa, kun ei tarvitse selvittää kaikkea yksin</h2>
+        <p>Suomessa asuminen on enemmän kuin paperityötä. Autan myös näissä, joita harva osaa kysyä etukäteen:</p>
+      </div>
+      <div class="life-grid">
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-health"/></svg></span><div><h4>Terveydenhuolto</h4><p>Miten terveyskeskus, hammashoito ja apteekki toimivat, ja mitä sanoa kun tarvitset apua nopeasti.</p></div></div>
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-bank"/></svg></span><div><h4>Pankki ja raha</h4><p>Tilin avaaminen, verkkopankkitunnukset ja suomalaiset maksutavat, jotka poikkeavat totutusta.</p></div></div>
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-talk"/></svg></span><div><h4>Työkulttuuri</h4><p>Suora viestintä, hiljaisuuden merkitys ja kokouskäytännöt — asiat, jotka yllättävät useimmat.</p></div></div>
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-family"/></svg></span><div><h4>Perhe ja koulu</h4><p>Päivähoito, koulut ja neuvola, jos muutat Suomeen perheen kanssa.</p></div></div>
+        
+      </div>
+    </div>
+
+    <div data-lang-block data-lang="pl">
+      <div class="section-head">
+        <h2>Łatwiej, kiedy nie trzeba wszystkiego odkrywać samemu</h2>
+        <p>Życie w Finlandii to więcej niż formalności. Pomagam też w sprawach, o które mało kto pyta z wyprzedzeniem:</p>
+      </div>
+      <div class="life-grid">
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-health"/></svg></span><div><h4>Opieka zdrowotna</h4><p>Jak działa przychodnia, dentysta i apteka — i co powiedzieć, gdy potrzebujesz szybkiej pomocy.</p></div></div>
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-bank"/></svg></span><div><h4>Bank i finanse</h4><p>Otwarcie konta, bankowość internetowa i fińskie sposoby płatności, które różnią się od znanych.</p></div></div>
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-talk"/></svg></span><div><h4>Kultura pracy</h4><p>Bezpośrednia komunikacja, znaczenie ciszy i zasady spotkań — rzeczy, które zaskakują większość.</p></div></div>
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-family"/></svg></span><div><h4>Rodzina i szkoła</h4><p>Żłobek, szkoły i opieka nad dzieckiem, jeśli przeprowadzasz się do Finlandii z rodziną.</p></div></div>
+        
+      </div>
+    </div>
+
+    <div data-lang-block data-lang="en">
+      <div class="section-head">
+        <h2>Easier, when you don't have to figure it all out alone</h2>
+        <p>Living in Finland is more than paperwork. I also help with the things few people know to ask about in advance:</p>
+      </div>
+      <div class="life-grid">
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-health"/></svg></span><div><h4>Healthcare</h4><p>How the health center, dentist, and pharmacy work — and what to say when you need help quickly.</p></div></div>
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-bank"/></svg></span><div><h4>Banking and money</h4><p>Opening an account, online banking, and Finnish payment habits that differ from what you're used to.</p></div></div>
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-talk"/></svg></span><div><h4>Work culture</h4><p>Direct communication, the meaning of silence, and meeting habits — things that catch most people off guard.</p></div></div>
+        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-family"/></svg></span><div><h4>Family and school</h4><p>Daycare, schools, and child health clinics, if you're moving to Finland with a family.</p></div></div>
+        
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ COMPANIES ============ -->
+
+
+<!-- ============ PROCESS ============ -->
+<!-- ============ CONTACT ============ -->
 <section class="block about" id="about">
   <div class="wrap">
 
@@ -719,346 +918,27 @@
   </div>
 </section>
 
-<!-- ============ FOR WHOM (roles) ============ -->
-<section class="block roles">
-  <div class="wrap">
-
-    <div class="section-head">
-      <div data-lang-block data-lang="fi"><h2>Riippumatta roolistasi</h2></div>
-      <div data-lang-block data-lang="pl"><h2>Bez względu na twoją rolę</h2></div>
-      <div data-lang-block data-lang="en"><h2>Whatever your role</h2></div>
-    </div>
-
-    <div class="role-grid" data-lang-block data-lang="fi">
-      <div class="role-card"><h3>Toimitusjohtajalle</h3><p>Neuvottelet suomalaisen kumppanin tai viranomaisen kanssa. Väärä sana voi maksaa kalliisti. Varmistan, että viestisi menee perille oikein.</p></div>
-      <div class="role-card"><h3>Asiantuntijalle</h3><p>Palaverissa tekniset sanat ovat tärkeitä. Tunnen teollisuuden ja telakan sanaston. Keskustelu pysyy täsmällisenä.</p></div>
-      <div class="role-card"><h3>Työntekijälle</h3><p>Et tarvitse titteliä saadaksesi apua. Autan asunnon haussa, verokortissa ja pankkitilissä. Arki hoituu ilman stressiä.</p></div>
-    </div>
-    <div class="role-grid" data-lang-block data-lang="pl">
-      <div class="role-card"><h3>Dla prezesa</h3><p>Negocjujesz z fińskim partnerem albo urzędem. Złe słowo może dużo kosztować. Dbam, żeby twoja wiadomość dotarła dobrze.</p></div>
-      <div class="role-card"><h3>Dla specjalisty</h3><p>Na spotkaniu liczą się słowa techniczne. Znam słownictwo przemysłu i stoczni. Rozmowa zostaje precyzyjna.</p></div>
-      <div class="role-card"><h3>Dla pracownika</h3><p>Nie potrzebujesz stanowiska, żeby dostać pomoc. Pomagam w mieszkaniu, karcie podatkowej i koncie bankowym. Codzienne sprawy bez stresu.</p></div>
-    </div>
-    <div class="role-grid" data-lang-block data-lang="en">
-      <div class="role-card"><h3>For the CEO</h3><p>You're negotiating with a Finnish partner or authority. The wrong word can cost a lot. I make sure your message lands right.</p></div>
-      <div class="role-card"><h3>For the specialist</h3><p>In a meeting, technical words matter. I know the vocabulary of industry and shipyards. The conversation stays precise.</p></div>
-      <div class="role-card"><h3>For the employee</h3><p>You don't need a title to get help. I help with housing, tax cards, and bank accounts. Everyday things, without stress.</p></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ============ SERVICES ============ -->
-<section class="block services" id="services">
+<section class="block process" id="how">
   <div class="wrap">
 
     <div data-lang-block data-lang="fi">
-      <div class="section-head"><h2>Mistä voin auttaa</h2></div>
-      <div class="svc-list">
-        <div class="svc-card"><div><h3>Tulkkaus</h3></div>
-          <ul>
-            <li>Liiketapaamiset ja neuvottelut, paikan päällä tai etänä (Teams, Zoom)</li>
-            <li>Tekniset projektipalaverit ja työmaakäynnit</li>
-            <li>Asiakirjojen käännökset nopealla aikataululla — sopimukset, tarjoukset, kirjeenvaihto</li>
-            <li>Tulkkausta, joka lukee tilannetta, ei vain lauseita</li>
-          </ul>
-        </div>
-        <div class="svc-card"><div><h3>Asettuminen Suomeen tai Puolaan</h3></div>
-          <ul>
-            <li>Muutto Puolaan: asunto, PESEL, meldunek ja pankkitili</li>
-            <li>Asunnon haku ja vuokraneuvottelu</li>
-            <li>Viranomaisrekisteröinnit: DVV, Kela, verokortti, pankkitili</li>
-            <li>Selkeä ennakkotieto siitä, mitä kukin virasto odottaa ennen kuin astut ovesta sisään</li>
-            <li>Jatkuva tuki ensimmäisten, usein sekavimpien kuukausien aikana</li>
-          </ul>
-        </div>
-        <div class="svc-card"><div><h3>Kuljetus- ja logistiikka-ala</h3></div>
-          <ul>
-            <li>CMR-asiakirjojen käännökset</li>
-            <li>Neuvottelutulkkaus kuljetus- ja logistiikkasopimuksissa</li>
-            <li>Tuki ajoneuvohankinnoissa ja tullausprosesseissa</li>
-            <li>Kuljettajakoulutusmateriaalien käännökset</li>
-          </ul>
-        </div>
-        <div class="svc-card"><div><h3>Yritysten yhteyshenkilö Suomi–Puola</h3></div>
-          <ul>
-            <li>Paikallinen yhteyshenkilö puolalaiselle yritykselle Suomessa</li>
-            <li>Kumppanien ja asiakkaiden etsintä sekä tapaamisten järjestäminen</li>
-            <li>Tarjousten, esitteiden ja verkkosivujen käännökset</li>
-            <li>Yhteydet Puolaan suomalaisille yrityksille</li>
-          </ul>
-        </div>
-      </div>
+      <div class="section-head"><h2>Näin työskentelen</h2></div>
+      <div class="trust-row"><div class="trust"><b>Luottamuksellisesti</b><span>Asiakkaan ja työntekijän asiat pysyvät meidän välisinämme.</span></div><div class="trust"><b>Hinta-arvio ensin</b><span>Kerron arvion ennen kuin työ alkaa. Ei yllätyksiä laskussa.</span></div><div class="trust"><b>Lasku yritykselle</b><span>Laskutus UKKO.fi:n kautta, joten saat asianmukaisen laskun.</span></div><div class="trust"><b>Paikan päällä tai etänä</b><span>Turku, Espoo, Varsova, Gdańsk tai Teams ja Zoom.</span></div></div>
     </div>
 
     <div data-lang-block data-lang="pl">
-      <div class="section-head"><h2>W czym mogę pomóc</h2></div>
-      <div class="svc-list">
-        <div class="svc-card"><div><h3>Tłumaczenia</h3></div>
-          <ul>
-            <li>Spotkania biznesowe i negocjacje, na miejscu lub zdalnie (Teams, Zoom)</li>
-            <li>Techniczne spotkania projektowe i wizyty na obiekcie</li>
-            <li>Tłumaczenia dokumentów w krótkim terminie — umowy, oferty, korespondencja</li>
-            <li>Tłumaczenie, które czyta sytuację, a nie tylko zdania</li>
-          </ul>
-        </div>
-        <div class="svc-card"><div><h3>Osiedlenie się w Finlandii lub w Polsce</h3></div>
-          <ul>
-            <li>Przeprowadzka do Polski: mieszkanie, PESEL, zameldowanie i konto w banku</li>
-            <li>Poszukiwanie mieszkania i negocjacje warunków najmu</li>
-            <li>Rejestracja w urzędach: DVV, Kela, karta podatkowa, konto bankowe</li>
-            <li>Jasne wyjaśnienie, czego dana instytucja od ciebie oczekuje, zanim tam wejdziesz</li>
-            <li>Stałe wsparcie w pierwszych, najbardziej chaotycznych miesiącach</li>
-          </ul>
-        </div>
-        <div class="svc-card"><div><h3>Transport i logistyka</h3></div>
-          <ul>
-            <li>Tłumaczenia dokumentów CMR</li>
-            <li>Tłumaczenie negocjacji w branży transportowej i logistycznej</li>
-            <li>Wsparcie przy zakupie pojazdów i w procesach celnych</li>
-            <li>Tłumaczenie materiałów szkoleniowych dla kierowców</li>
-          </ul>
-        </div>
-        <div class="svc-card"><div><h3>Łącznik dla firm Finlandia–Polska</h3></div>
-          <ul>
-            <li>Lokalna osoba kontaktowa w Finlandii dla polskiej firmy</li>
-            <li>Wyszukiwanie partnerów i klientów oraz organizacja spotkań</li>
-            <li>Tłumaczenie ofert, broszur i stron internetowych</li>
-            <li>Kontakty w Polsce dla fińskich firm</li>
-          </ul>
-        </div>
-      </div>
+      <div class="section-head"><h2>Jak pracuję</h2></div>
+      <div class="trust-row"><div class="trust"><b>Poufnie</b><span>Sprawy firmy i pracownika zostają między nami.</span></div><div class="trust"><b>Najpierw wycena</b><span>Podaję szacunkowy koszt, zanim zacznę pracę. Bez niespodzianek na fakturze.</span></div><div class="trust"><b>Faktura dla firmy</b><span>Rozliczenie przez UKKO.fi, więc otrzymujesz prawidłową fakturę.</span></div><div class="trust"><b>Na miejscu lub zdalnie</b><span>Turku, Espoo, Warszawa, Gdańsk albo Teams i Zoom.</span></div></div>
     </div>
 
     <div data-lang-block data-lang="en">
-      <div class="section-head"><h2>What I can help with</h2></div>
-      <div class="svc-list">
-        <div class="svc-card"><div><h3>Interpreting</h3></div>
-          <ul>
-            <li>Business meetings and negotiations, in person or remote (Teams, Zoom)</li>
-            <li>Technical project meetings and site visits</li>
-            <li>Document translation on short notice — contracts, offers, correspondence</li>
-            <li>Interpreting that reads the room, not just the sentence</li>
-          </ul>
-        </div>
-        <div class="svc-card"><div><h3>Settling in Finland or Poland</h3></div>
-          <ul>
-            <li>Moving to Poland: flat, PESEL, address registration and bank account</li>
-            <li>Finding housing and negotiating the lease</li>
-            <li>Registering with the authorities: DVV, Kela, tax card, bank account</li>
-            <li>A clear picture of what each institution expects before you walk in the door</li>
-            <li>Ongoing support through the first, most confusing months</li>
-          </ul>
-        </div>
-        <div class="svc-card"><div><h3>Transport &amp; logistics</h3></div>
-          <ul>
-            <li>CMR document translation</li>
-            <li>Negotiation interpreting for transport and logistics deals</li>
-            <li>Support with vehicle purchases and customs processes</li>
-            <li>Translation of driver training materials</li>
-          </ul>
-        </div>
-        <div class="svc-card"><div><h3>A business contact between Finland and Poland</h3></div>
-          <ul>
-            <li>A local contact person in Finland for a Polish company</li>
-            <li>Finding partners and customers, arranging meetings</li>
-            <li>Translating offers, brochures and websites</li>
-            <li>Contacts in Poland for Finnish companies</li>
-          </ul>
-        </div>
-      </div>
+      <div class="section-head"><h2>How I work</h2></div>
+      <div class="trust-row"><div class="trust"><b>Confidential</b><span>Company and employee matters stay between us.</span></div><div class="trust"><b>Estimate first</b><span>You get a price estimate before work starts. No surprises on the invoice.</span></div><div class="trust"><b>Proper invoicing</b><span>Billed through UKKO.fi, so you receive a valid invoice.</span></div><div class="trust"><b>On site or remote</b><span>Turku, Espoo, Warsaw, Gdańsk, or Teams and Zoom.</span></div></div>
     </div>
 
   </div>
 </section>
 
-
-<!-- ============ SALES, STRATEGY & DEVELOPMENT ============ -->
-<section class="block growth" id="growth">
-  <div class="wrap">
-
-    <div data-lang-block data-lang="fi">
-      <div class="section-head"><h2>Myynti, strategia ja kehitys</h2><p>Kieli on vasta alku. Autan yrityksiä myymään, kasvamaan ja kehittämään asiakaspalveluaan Suomen, Puolan ja Pohjoismaiden välillä.</p></div>
-      <div class="role-grid" data-lang-block data-lang="fi">
-        <div class="role-card"><h3>Myynti ja asiakassuhteet</h3><p>Hoidan asiakkaan koko polun: tarpeen kartoitus, tarjous, tilauksen seuranta ja reklamaatio ratkaisuun asti. Myyntikokemusta suoraan asiakkaiden kanssa, suomeksi ja puolaksi.</p></div>
-        <div class="role-card"><h3>Strategia ja markkinoille tulo</h3><p>Rakennan puolalaiselle valmistajalle reitin Suomen markkinalle: kohdeasiakkaat, kilpailijat, jälleenmyyjät ja oikea viesti. Esimerkkinä hissien modernisointimarkkina.</p></div>
-        <div class="role-card"><h3>Kehitystyö</h3><p>Kehitän palvelua jatkuvasti: kolmikielinen verkkosivu, tarjouspohjat ja selkeät muistilistat asiakkaille. Uudet digitaaliset työkalut otetaan käyttöön ja asiakkaat opastetaan niihin.</p></div>
-      </div>
-      <div class="strength-row" data-lang-block data-lang="fi">
-        <div class="strength rv"><b>Ennen ja jälkeen kaupan</b><span>Hinta- ja saatavuuskysymykset, tuotevaihtoehdot ja toimitusten seuranta.</span></div>
-        <div class="strength rv"><b>Reklamaatiot hallintaan</b><span>Kirjaus, seuranta ja eskalointi oikealle tiimille, kunnes asia on ratkaistu.</span></div>
-        <div class="strength rv"><b>Tiimit samaan pöytään</b><span>Myynti, tekninen tuki ja logistiikka puhuvat samaa kieltä.</span></div>
-        <div class="strength rv"><b>Tekninen sanasto</b><span>Sähkö, energia, kiinteistötekniikka ja teollisuus.</span></div>
-      </div>
-    </div>
-
-    <div data-lang-block data-lang="pl">
-      <div class="section-head"><h2>Sprzedaż, strategia i rozwój</h2><p>Język to dopiero początek. Pomagam firmom sprzedawać, rosnąć i rozwijać obsługę klienta między Finlandią, Polską i krajami nordyckimi.</p></div>
-      <div class="role-grid" data-lang-block data-lang="pl">
-        <div class="role-card"><h3>Sprzedaż i relacje z klientami</h3><p>Prowadzę klienta przez cały proces: rozpoznanie potrzeb, oferta, śledzenie zamówienia i reklamacja aż do rozwiązania. Doświadczenie w sprzedaży bezpośrednio z klientami, po fińsku i po polsku.</p></div>
-        <div class="role-card"><h3>Strategia i wejście na rynek</h3><p>Buduję dla polskiego producenta drogę na rynek fiński: docelowi klienci, konkurencja, dystrybutorzy i właściwy przekaz. Przykład: rynek modernizacji wind.</p></div>
-        <div class="role-card"><h3>Rozwój</h3><p>Stale rozwijam usługę: trójjęzyczna strona, szablony ofert i jasne listy kontrolne dla klientów. Wdrażam nowe narzędzia cyfrowe i pokazuję klientom, jak z nich korzystać.</p></div>
-      </div>
-      <div class="strength-row" data-lang-block data-lang="pl">
-        <div class="strength rv"><b>Przed i po sprzedaży</b><span>Pytania o cenę i dostępność, dobór produktów i śledzenie dostaw.</span></div>
-        <div class="strength rv"><b>Reklamacje pod kontrolą</b><span>Rejestracja, monitorowanie i eskalacja do właściwego zespołu aż do rozwiązania.</span></div>
-        <div class="strength rv"><b>Zespoły przy jednym stole</b><span>Sprzedaż, wsparcie techniczne i logistyka mówią jednym językiem.</span></div>
-        <div class="strength rv"><b>Słownictwo techniczne</b><span>Elektryka, energetyka, technika budynkowa i przemysł.</span></div>
-      </div>
-    </div>
-
-    <div data-lang-block data-lang="en">
-      <div class="section-head"><h2>Sales, strategy and development</h2><p>Language is only the start. I help companies sell, grow and develop their customer care across Finland, Poland and the Nordics.</p></div>
-      <div class="role-grid" data-lang-block data-lang="en">
-        <div class="role-card"><h3>Sales and customer relationships</h3><p>I handle the full customer journey: needs analysis, offer, order follow-up, and complaints through to resolution. Hands-on sales experience with customers, in Finnish and Polish.</p></div>
-        <div class="role-card"><h3>Strategy and market entry</h3><p>I build a route into the Finnish market for Polish manufacturers: target customers, competitors, distributors and the right message. One example: the lift modernisation market.</p></div>
-        <div class="role-card"><h3>Development</h3><p>I keep improving the service: a trilingual website, offer templates and clear checklists for clients. New digital tools get adopted, and customers are shown how to use them.</p></div>
-      </div>
-      <div class="strength-row" data-lang-block data-lang="en">
-        <div class="strength rv"><b>Pre-sales and after-sales</b><span>Price and availability questions, product alternatives and delivery follow-up.</span></div>
-        <div class="strength rv"><b>Complaints under control</b><span>Logging, follow-up and escalation to the right team until it's resolved.</span></div>
-        <div class="strength rv"><b>Teams at one table</b><span>Sales, technical support and logistics speaking the same language.</span></div>
-        <div class="strength rv"><b>Technical vocabulary</b><span>Electrical, energy, building services and industry.</span></div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ============ SECTORS ============ -->
-<section class="block sectors" id="sectors">
-  <div class="wrap">
-    <div data-lang-block data-lang="fi">
-      <div class="section-head"><h2>Toimialat, joilla autan</h2><p>Tulkkaus ja asettautuminen toimivat jokaisella alalla. Tässä tyypillisiä tilanteita:</p></div>
-      <div class="sector-grid"><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-gear"/></svg></span><h3>Teollisuus ja telakat</h3><p>Tekniset palaverit, työohjeet ja turvallisuusperehdytys puolalaisille asentajille ja hitsaajille.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-crane"/></svg></span><h3>Rakentaminen</h3><p>Työmaakokoukset, perehdytys, työsopimukset sekä Valtti-kortti ja rakennusalan veronumero.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-truck"/></svg></span><h3>Kuljetus ja logistiikka</h3><p>CMR-asiakirjat, kuljetussopimukset, tullaus ja kuljettajien koulutusmateriaalit.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-lift"/></svg></span><h3>Hissit ja kiinteistötekniikka</h3><p>Yhteyshenkilö puolalaisille valmistajille: tarjoukset, kokoukset ja asennustyön tulkkaus modernisoinneissa.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-bolt"/></svg></span><h3>Energia ja infra</h3><p>Tuulivoima-, sähköverkko- ja voimalaitoshankkeiden tekniset kokoukset ja asiakirjat.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-health"/></svg></span><h3>Terveys ja hoiva</h3><p>Asiointitulkkaus vastaanotolla, Kelan ja työterveyden asiat sekä rekrytoitujen hoitajien perehdytys.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-code"/></svg></span><h3>IT ja teknologia</h3><p>Puolalaiset kehittäjät ja suomalaiset tiimit: palaverit, sopimukset ja muutto Suomeen.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-sprout"/></svg></span><h3>Maatalous ja kausityö</h3><p>Kausityöntekijöiden perehdytys, työsopimukset ja arjen asiat ensimmäisistä päivistä alkaen.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-bag"/></svg></span><h3>Kauppa ja palvelut</h3><p>Myyntineuvottelut, maahantuonti ja asiakaspalvelu puolaksi.</p></div></div>
-      <div class="cta-band"><div><h3>Etkö löydä omaa alaasi?</h3><p>Kysy silti. Kieli ja kulttuuri ovat samat joka alalla, ja sanasto opitaan.</p></div><a class="btn-light" href="#contact">Kysy Eevalta</a></div>
-    </div>
-    <div data-lang-block data-lang="pl">
-      <div class="section-head"><h2>Branże, w których pomagam</h2><p>Tłumaczenie i pomoc w osiedleniu się sprawdzają się w każdej branży. Oto typowe sytuacje:</p></div>
-      <div class="sector-grid"><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-gear"/></svg></span><h3>Przemysł i stocznie</h3><p>Spotkania techniczne, instrukcje pracy i szkolenia BHP dla polskich monterów i spawaczy.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-crane"/></svg></span><h3>Budownictwo</h3><p>Narady na budowie, wdrożenie pracowników, umowy o pracę oraz karta Valtti i fiński numer podatkowy dla budownictwa.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-truck"/></svg></span><h3>Transport i logistyka</h3><p>Dokumenty CMR, umowy przewozowe, odprawy celne i materiały szkoleniowe dla kierowców.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-lift"/></svg></span><h3>Windy i technika budynkowa</h3><p>Osoba kontaktowa dla polskich producentów: oferty, spotkania i tłumaczenie przy montażu w modernizacjach.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-bolt"/></svg></span><h3>Energetyka i infrastruktura</h3><p>Spotkania techniczne i dokumentacja w projektach wiatrowych, sieciowych i elektrowni.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-health"/></svg></span><h3>Zdrowie i opieka</h3><p>Tłumaczenie podczas wizyt, sprawy Kela i medycyny pracy oraz wdrożenie zatrudnionych pielęgniarek.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-code"/></svg></span><h3>IT i technologie</h3><p>Polscy programiści i fińskie zespoły: spotkania, umowy i przeprowadzka do Finlandii.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-sprout"/></svg></span><h3>Rolnictwo i praca sezonowa</h3><p>Wdrożenie pracowników sezonowych, umowy o pracę i codzienne sprawy od pierwszych dni.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-bag"/></svg></span><h3>Handel i usługi</h3><p>Negocjacje sprzedażowe, import i obsługa klienta po polsku.</p></div></div>
-      <div class="cta-band"><div><h3>Nie widzisz swojej branży?</h3><p>Zapytaj mimo to. Język i kultura są te same w każdej branży, a słownictwa można się nauczyć.</p></div><a class="btn-light" href="#contact">Zapytaj Eevę</a></div>
-    </div>
-    <div data-lang-block data-lang="en">
-      <div class="section-head"><h2>Sectors I work with</h2><p>Interpreting and relocation support work in every field. Typical situations:</p></div>
-      <div class="sector-grid"><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-gear"/></svg></span><h3>Industry and shipyards</h3><p>Technical meetings, work instructions and safety induction for Polish fitters and welders.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-crane"/></svg></span><h3>Construction</h3><p>Site meetings, induction, employment contracts, plus the Valtti card and the construction tax number.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-truck"/></svg></span><h3>Transport and logistics</h3><p>CMR documents, haulage contracts, customs and driver training materials.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-lift"/></svg></span><h3>Lifts and building services</h3><p>A Finnish contact for Polish manufacturers: offers, meetings and on-site interpreting in modernisation projects.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-bolt"/></svg></span><h3>Energy and infrastructure</h3><p>Technical meetings and documents for wind, grid and power plant projects.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-health"/></svg></span><h3>Health and care</h3><p>Interpreting at appointments, Kela and occupational health matters, and induction for recruited nurses.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-code"/></svg></span><h3>IT and technology</h3><p>Polish developers and Finnish teams: meetings, contracts and moving to Finland.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-sprout"/></svg></span><h3>Agriculture and seasonal work</h3><p>Induction, employment contracts and everyday matters for seasonal workers from day one.</p></div><div class="sector"><span class="s-icon"><svg class="icon"><use href="#i-bag"/></svg></span><h3>Retail and services</h3><p>Sales negotiations, imports and customer service in Polish.</p></div></div>
-      <div class="cta-band"><div><h3>Don't see your sector?</h3><p>Ask anyway. Language and culture are the same in every field, and the vocabulary can be learned.</p></div><a class="btn-light" href="#contact">Ask Eeva</a></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ EVERYDAY LIFE ============ -->
-<section class="block life" id="life">
-  <div class="wrap">
-
-    <div data-lang-block data-lang="fi">
-      <div class="section-head">
-        <h2>Helpompaa, kun ei tarvitse selvittää kaikkea yksin</h2>
-        <p>Suomessa asuminen on enemmän kuin paperityötä. Autan myös näissä, joita harva osaa kysyä etukäteen:</p>
-      </div>
-      <div class="life-grid">
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-health"/></svg></span><div><h4>Terveydenhuolto</h4><p>Miten terveyskeskus, hammashoito ja apteekki toimivat, ja mitä sanoa kun tarvitset apua nopeasti.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-bank"/></svg></span><div><h4>Pankki ja raha</h4><p>Tilin avaaminen, verkkopankkitunnukset ja suomalaiset maksutavat, jotka poikkeavat totutusta.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-talk"/></svg></span><div><h4>Työkulttuuri</h4><p>Suora viestintä, hiljaisuuden merkitys ja kokouskäytännöt — asiat, jotka yllättävät useimmat.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-family"/></svg></span><div><h4>Perhe ja koulu</h4><p>Päivähoito, koulut ja neuvola, jos muutat Suomeen perheen kanssa.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-season"/></svg></span><div><h4>Vuodenajat ja arki</h4><p>Pimeä talvi, valoisat kesäyöt — ja miten suomalaiset oikeasti elävät niiden kanssa.</p></div></div>
-      </div>
-    </div>
-
-    <div data-lang-block data-lang="pl">
-      <div class="section-head">
-        <h2>Łatwiej, kiedy nie trzeba wszystkiego odkrywać samemu</h2>
-        <p>Życie w Finlandii to więcej niż formalności. Pomagam też w sprawach, o które mało kto pyta z wyprzedzeniem:</p>
-      </div>
-      <div class="life-grid">
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-health"/></svg></span><div><h4>Opieka zdrowotna</h4><p>Jak działa przychodnia, dentysta i apteka — i co powiedzieć, gdy potrzebujesz szybkiej pomocy.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-bank"/></svg></span><div><h4>Bank i finanse</h4><p>Otwarcie konta, bankowość internetowa i fińskie sposoby płatności, które różnią się od znanych.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-talk"/></svg></span><div><h4>Kultura pracy</h4><p>Bezpośrednia komunikacja, znaczenie ciszy i zasady spotkań — rzeczy, które zaskakują większość.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-family"/></svg></span><div><h4>Rodzina i szkoła</h4><p>Żłobek, szkoły i opieka nad dzieckiem, jeśli przeprowadzasz się do Finlandii z rodziną.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-season"/></svg></span><div><h4>Pory roku i codzienność</h4><p>Ciemna zima, jasne letnie noce — i jak Finowie naprawdę sobie z tym radzą.</p></div></div>
-      </div>
-    </div>
-
-    <div data-lang-block data-lang="en">
-      <div class="section-head">
-        <h2>Easier, when you don't have to figure it all out alone</h2>
-        <p>Living in Finland is more than paperwork. I also help with the things few people know to ask about in advance:</p>
-      </div>
-      <div class="life-grid">
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-health"/></svg></span><div><h4>Healthcare</h4><p>How the health center, dentist, and pharmacy work — and what to say when you need help quickly.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-bank"/></svg></span><div><h4>Banking and money</h4><p>Opening an account, online banking, and Finnish payment habits that differ from what you're used to.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-talk"/></svg></span><div><h4>Work culture</h4><p>Direct communication, the meaning of silence, and meeting habits — things that catch most people off guard.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-family"/></svg></span><div><h4>Family and school</h4><p>Daycare, schools, and child health clinics, if you're moving to Finland with a family.</p></div></div>
-        <div class="life-item"><span class="li-icon"><svg class="icon"><use href="#i-season"/></svg></span><div><h4>Seasons and daily life</h4><p>Dark winters, bright summer nights — and how Finns actually live with them.</p></div></div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ============ COMPANIES ============ -->
-<section class="block roles" id="companies">
-  <div class="wrap">
-
-    <div class="section-head">
-      <div data-lang-block data-lang="fi"><h2>Yrityksille, joiden ihmiset muuttavat</h2></div>
-      <div data-lang-block data-lang="pl"><h2>Dla firm, których ludzie się przeprowadzają</h2></div>
-      <div data-lang-block data-lang="en"><h2>For companies whose people move</h2></div>
-    </div>
-
-    <div class="role-grid" data-lang-block data-lang="fi">
-      <div class="role-card"><h3>Puolasta Suomeen</h3><p>Uusi työntekijä tulee Espooseen tai Turkuun. Hoidan hänen kanssaan DVV-rekisteröinnin, Kelan, verokortin ja asunnon haun, ja tulkkaan siellä, missä tarvitaan.</p></div>
-      <div class="role-card"><h3>Suomesta Puolaan</h3><p>Suomalainen muuttaa Varsovaan tai Gdańskiin. Autan asunnon kanssa, PESEL-numeron ja osoitteen rekisteröinnissä sekä pankkitilin avaamisessa.</p></div>
-      <div class="role-card"><h3>Ilman sitoumusta</h3><p>Työskentelen toimeksiannoittain ja laskutan työ kerrallaan. Ensimmäisen muuton voi ottaa kokeiluna.</p></div>
-    </div>
-    <div class="role-grid" data-lang-block data-lang="pl">
-      <div class="role-card"><h3>Z Polski do Finlandii</h3><p>Nowy pracownik przyjeżdża do Espoo albo Turku. Załatwiam z nim rejestrację w DVV, Kelę, kartę podatkową i szukanie mieszkania, a tam, gdzie trzeba, tłumaczę.</p></div>
-      <div class="role-card"><h3>Z Finlandii do Polski</h3><p>Fin przeprowadza się do Warszawy albo Gdańska. Pomagam z mieszkaniem, numerem PESEL, zameldowaniem i kontem w banku.</p></div>
-      <div class="role-card"><h3>Bez zobowiązań</h3><p>Pracuję na zlecenie i wystawiam fakturę za każde zadanie. Pierwszą przeprowadzkę można potraktować jako próbę.</p></div>
-    </div>
-    <div class="role-grid" data-lang-block data-lang="en">
-      <div class="role-card"><h3>Poland to Finland</h3><p>A new hire arrives in Espoo or Turku. I handle DVV registration, Kela, the tax card and the flat search with them, and interpret wherever it's needed.</p></div>
-      <div class="role-card"><h3>Finland to Poland</h3><p>A Finn moves to Warsaw or Gdańsk. I help with the flat, the PESEL number, address registration and the bank account.</p></div>
-      <div class="role-card"><h3>No commitment</h3><p>I work per assignment and invoice per job. The first relocation can be a trial.</p></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ============ PROCESS ============ -->
-<section class="block process">
-  <div class="wrap">
-
-    <div data-lang-block data-lang="fi">
-      <div class="section-head"><h2>Kolme askelta alkuun</h2></div>
-      <ol class="steps">
-        <li class="step"><b>Ota yhteyttä</b><span>Kerro lyhyesti, mitä tarvitset ja millä aikataululla.</span></li>
-        <li class="step"><b>Kartoitetaan tilanne</b><span>Lyhyt puhelu, jossa selvitetään laajuus ja aikataulu.</span></li>
-        <li class="step"><b>Aloitetaan</b><span>Yleensä päivien, ei viikkojen sisällä.</span></li>
-      </ol>
-    </div>
-
-    <div data-lang-block data-lang="pl">
-      <div class="section-head"><h2>Trzy kroki do startu</h2></div>
-      <ol class="steps">
-        <li class="step"><b>Napisz lub zadzwoń</b><span>Krótko opisz, czego potrzebujesz i w jakim terminie.</span></li>
-        <li class="step"><b>Ustalamy zakres</b><span>Krótka rozmowa o skali i harmonogramie.</span></li>
-        <li class="step"><b>Zaczynamy działać</b><span>Zwykle w ciągu dni, nie tygodni.</span></li>
-      </ol>
-    </div>
-
-    <div data-lang-block data-lang="en">
-      <div class="section-head"><h2>Three steps to get moving</h2></div>
-      <ol class="steps">
-        <li class="step"><b>Reach out</b><span>Tell me briefly what you need and by when.</span></li>
-        <li class="step"><b>We map it</b><span>A short call to understand scope and timing.</span></li>
-        <li class="step"><b>We get moving</b><span>Usually within days, not weeks.</span></li>
-      </ol>
-    </div>
-
-  </div>
-</section>
-
-<!-- ============ CONTACT ============ -->
 <section class="contact" id="contact">
   <div class="wrap">
 
@@ -1123,25 +1003,25 @@
 <footer class="foot">
   <div class="foot-cols" data-lang-block data-lang="fi">
     <div><h4>FinPol Link</h4><p>Suomi-puola tulkkaus ja asettautumispalvelut yrityksille ja ihmisille, jotka liikkuvat maiden välillä.</p></div>
-    <div><h4>Palvelut</h4><ul><li><a href="#services">Tulkkaus ja asettautuminen</a></li><li><a href="#growth">Myynti ja kehitys</a></li><li><a href="#sectors">Toimialat</a></li></ul></div>
+    <div><h4>Palvelut</h4><ul><li><a href="#services">Palvelut</a></li><li><a href="#how">Näin työskentelen</a></li></ul></div>
     <div><h4>Kenelle</h4><ul><li><a href="#companies">Yrityksille</a></li><li><a href="#life">Muuttajalle</a></li><li><a href="#about">Minusta</a></li></ul></div>
     <div><h4>Yhteystiedot</h4><ul><li><a href="tel:+358408502686">+358 40 850 2686 (FI)</a></li><li><a href="tel:+48570257370">+48 570 257 370 (PL)</a></li><li><a href="mailto:eeva.piiroinen@gmail.com">eeva.piiroinen@gmail.com</a></li><li><a href="https://wa.me/358408502686" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
   </div>
   <div class="foot-cols" data-lang-block data-lang="pl">
     <div><h4>FinPol Link</h4><p>Tłumaczenia fińsko-polskie i pomoc w osiedleniu się dla firm i osób, które przenoszą się między oboma krajami.</p></div>
-    <div><h4>Usługi</h4><ul><li><a href="#services">Tłumaczenia i osiedlenie</a></li><li><a href="#growth">Sprzedaż i rozwój</a></li><li><a href="#sectors">Branże</a></li></ul></div>
+    <div><h4>Usługi</h4><ul><li><a href="#services">Usługi</a></li><li><a href="#how">Jak pracuję</a></li></ul></div>
     <div><h4>Dla kogo</h4><ul><li><a href="#companies">Dla firm</a></li><li><a href="#life">Dla osób prywatnych</a></li><li><a href="#about">O mnie</a></li></ul></div>
     <div><h4>Kontakt</h4><ul><li><a href="tel:+358408502686">+358 40 850 2686 (FI)</a></li><li><a href="tel:+48570257370">+48 570 257 370 (PL)</a></li><li><a href="mailto:eeva.piiroinen@gmail.com">eeva.piiroinen@gmail.com</a></li><li><a href="https://wa.me/358408502686" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
   </div>
   <div class="foot-cols" data-lang-block data-lang="en">
     <div><h4>FinPol Link</h4><p>Finnish-Polish interpreting and relocation support for companies and people moving between the two countries.</p></div>
-    <div><h4>Services</h4><ul><li><a href="#services">Interpreting and relocation</a></li><li><a href="#growth">Sales and growth</a></li><li><a href="#sectors">Sectors</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="#services">Services</a></li><li><a href="#how">How I work</a></li></ul></div>
     <div><h4>Who it's for</h4><ul><li><a href="#companies">For companies</a></li><li><a href="#life">For individuals</a></li><li><a href="#about">About</a></li></ul></div>
     <div><h4>Contact</h4><ul><li><a href="tel:+358408502686">+358 40 850 2686 (FI)</a></li><li><a href="tel:+48570257370">+48 570 257 370 (PL)</a></li><li><a href="mailto:eeva.piiroinen@gmail.com">eeva.piiroinen@gmail.com</a></li><li><a href="https://wa.me/358408502686" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
   </div>
   <div class="foot-inner">
     <span>© FinPol Link — Eeva Piiroinen</span>
-    <a href="https://tinyurl.com/fipolink">tinyurl.com/fipolink</a>
+    <a href="https://tinyurl.com/finpollink">tinyurl.com/finpollink</a>
   </div>
 </footer>
 
@@ -1265,5 +1145,40 @@
   } else if(fab){ fab.classList.add('show'); }
 </script>
 
+
+<script>
+(()=>{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.timeline').forEach(t=>[...t.children].forEach((li,i)=>li.style.setProperty('--n',i)));
+  // reveal containers for stats + timeline
+  const show = el => el.classList.add('in');
+  const targets = document.querySelectorAll('.stats, .timeline-wrap');
+  const runCount = root => root.querySelectorAll('.kpi-n:not(.done)').forEach(c=>{
+    if(!c.offsetParent) return;
+    c.classList.add('done'); const to=+c.dataset.to;
+    if(reduce){c.textContent=to; return;}
+    const t0=performance.now(), d=1600;
+    const step=now=>{const p=Math.min(1,(now-t0)/d); c.textContent=Math.round(to*(1-Math.pow(1-p,4))); if(p<1) requestAnimationFrame(step);};
+    c.textContent='0'; requestAnimationFrame(step);
+  });
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ show(e.target); runCount(e.target); } }),{threshold:.25});
+    targets.forEach(t=>io.observe(t));
+  } else targets.forEach(show);
+  // re-run counters when language changes
+  document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>setTimeout(()=>{document.querySelectorAll('.stats.in').forEach(runCount)},50)));
+  // spotlight follows pointer
+  if(matchMedia('(hover:hover)').matches){
+    document.addEventListener('pointermove',e=>{
+      const c=e.target.closest && e.target.closest('.sector,.trust,.svc-card'); if(!c) return;
+      const r=c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px');
+    },{passive:true});
+  }
+  // scroll progress
+  const bar=document.querySelector('.progress');
+  if(bar){ let raf=0; const upd=()=>{raf=0; const h=document.documentElement; bar.style.transform='scaleX('+(h.scrollTop/((h.scrollHeight-h.clientHeight)||1))+')';};
+    addEventListener('scroll',()=>{ if(!raf) raf=requestAnimationFrame(upd); },{passive:true}); upd(); }
+})();
+</script>
 </body>
 </html>
